@@ -1,6 +1,6 @@
 # NIYOBYOSE Isaac Precieux
 
-**Software Engineer | Backend Systems · AI/ML · Cybersecurity · Robotics**
+**Software Engineer | Backend Systems · AI/ML**
 
 Student at Rwanda Coding Academy | Former Software Engineering Intern at CodVeda Technologies (2025)
 
@@ -12,7 +12,7 @@ Kigali, Rwanda | niyobyoseisaac@rca.ac.rw | Open to Remote Opportunities & Techn
 
 ## About Me
 
-I am a software engineering student and developer interested in building intelligent, secure, and reliable technology systems. My primary areas of focus are **Backend Engineering, Artificial Intelligence and Machine Learning, Cybersecurity, and Robotics**.
+I am a mid-level software engineer building intelligent, secure, and reliable technology systems. My primary areas of focus are **Backend Engineering, Artificial Intelligence and Machine Learning**.
 
 I enjoy working across the software and hardware stack, from designing backend architectures and developing APIs to training machine learning models, exploring system security, and building embedded and robotic systems.
 
